@@ -1,0 +1,2 @@
+Nomeie cada PDF como CODIGO_tipo.pdf (ex.: EMALTO_boleto.pdf, EMALTO_detalhamento.pdf).
+Na 3a coluna do destinatarios.csv escreva so o CODIGO: todos os PDFs dele vao no mesmo e-mail.
